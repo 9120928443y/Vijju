@@ -19,7 +19,7 @@ try {
 
 // ✅ Group Info (change these)
 const GROUP_THREAD_ID = "1728931761745259      // 1728931761745259
-const LOCKED_GROUP_NAME = "    // Locked naJAAT  KI MAA KA KALA BHOSXXXXX me
+const LOCKED_GROUP_NAME = "   jaat ki maa  ka bhosda 
 
 // ✅ Express Server to keep bot alive (for Render or UptimeRobot)
 const app = express();
